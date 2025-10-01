@@ -24,8 +24,12 @@
 
 ## 📫 Contato
 
-➡️ [salomaojunio@hotmail.com](mailto:salomaojunio@hotmail.com)  
-🔗 [LinkedIn](https://www.linkedin.com/in/dev-sjbatista/)  
+<div align="center"> 
+  <a href="https://www.instagram.com/sjsbatista" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
+ <a href="https://discord.gg/AXqzVmE" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a> 
+  <a href="https://www.linkedin.com/in/dev-sjbatista/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
+ 
+</div>  
 
 ## 📟 GitHub
 
@@ -36,10 +40,3 @@
   <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sjbatista&layout=compact&theme=radical"/>
 </div>
 <br>
-<div align="center"> 
-  <a href="https://www.instagram.com/sjsbatista" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
- <a href="https://discord.gg/AXqzVmE" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a> 
-  <a href="https://www.linkedin.com/in/dev-sjbatista/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-  <a href="https://api.whatsapp.com/send?phone=5531975336222&text=Olá ! Encontrei seu contato no GitHub !" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" target="_blank"></a>
- 
-</div>
