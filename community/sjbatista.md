@@ -9,7 +9,7 @@
 
 -  Gosto de Jogos Online, Animes, Correr e Treino 3 vezes por semana (começando a treinar na academia).
 
-- Perfil executor, colaborativo e analista.
+- Perfil executor, colaborativo e analista. 
 
 ## 🔧 Tecnologias e Ferramentas  
 - **Linguagens com as quais tenho maior familiaridade:**
